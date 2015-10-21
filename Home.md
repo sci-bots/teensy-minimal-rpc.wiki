@@ -14,6 +14,7 @@ The basic idea is to add the following methods:
 
  1. Create a `RingBufferDMA` instance with a specified buffer size.
  2. Enable DMA on `ADC` instance for specified channel (i.e., `adc->enableDMA(ADC_0)`).
+
 ### `disable_dma(ADC)` ###
 
  1. Destroy/delete `RingBufferDMA` instance associated with ADC channel.
